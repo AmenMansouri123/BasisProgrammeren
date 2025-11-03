@@ -1,21 +1,22 @@
-# Week 02 - Control Flow (if-statements en booleans)
+week-02/week_02.py
 
-# === Uitleg ===
-# Met 'if' kun je beslissingen maken in je programma.
+# week_02.py
+# Week 02 – if-statements oefenen
 
-leeftijd = int(input("Hoe oud ben je? "))
+# Vraag de gebruiker om een getal in te voeren
+getal = float(input("Voer een getal in: "))
 
-if leeftijd >= 18:
-    print("Je bent volwassen.")
+# Controleer of het getal positief, negatief of nul is
+if getal > 0:
+    print("Het getal is positief.")
+elif getal < 0:
+    print("Het getal is negatief.")
 else:
-    print("Je bent minderjarig.")
+    print("Het getal is nul.")
 
-# === Oefening 1 ===
-# Vraag de gebruiker om een leeftijd met input() en print of iemand mag stemmen (18 jaar en ouder).
-
-# === Oefening 2 ===
-# Maak een script dat controleert of een getal positief, negatief of nul is.
-
-# === Reflectie ===
-# Wat was lastig aan het werken met beslissingen in de code?
-# Schrijf op wat je nog wilt leren over if-statements.
+# Extra oefening: toon of het even of oneven is (alleen als het een geheel getal is)
+if getal % 1 == 0:  # controleer of het een geheel getal is
+    if int(getal) % 2 == 0:
+        print("Het getal is even.")
+    else:
+        print("Het getal is oneven.")
