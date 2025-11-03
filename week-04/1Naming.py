@@ -1,41 +1,76 @@
-# User_name | variabele | snake_case
+# gebruikers_naam | variabele | snake_case
+gebruikers_naam = "Jan"
 
-# last-name  | variabele | snake_case
+# laatste_naam | variabele | snake_case
+laatste_naam = "Jansen"
 
-# HTTPresponseCode | variabele | SCREAMING_SNAKE_CASE (const)
+# HTTP_RESPONSE_CODE | variabele | SCREAMING_SNAKE_CASE (const)
+HTTP_RESPONSE_CODE = 200
 
-# total-price | variabele | snake_case
+# totaal_prijs | variabele | snake_case
+totaal_prijs = 150.0
 
-# i | variabele | camelCase (geef betekenis)
+# i | variabele | camelCase
+i = 0  # teller
 
-# birthDate | variabele | snake_case
+# geboorteDatum | variabele | snake_case
+geboorte_datum = "01-01-2000"
 
-# MAX_SPEED | variabele | SCREAMING_SNAKE_CASE (const)
+# MAX_SNELHEID | variabele | SCREAMING_SNAKE_CASE (const)
+MAX_SNELHEID = 120
 
-# file2path | variabele | snake_case
+# bestand_pad | variabele | snake_case
+bestand_pad = "C:/documents/file.txt"
 
-# tempCelsius | variabele | snake_case
+# temperatuur_Celsius | variabele | snake_case
+temperatuur_Celsius = 25.0
 
-# Calculate_total | functie | snake_case
+# calculate_total | functie | snake_case
+def calculate_total(a, b):
+    return a + b
 
-# get-user id | functie | camelCase
+# getUserId | functie | camelCase
+def getUserId():
+    return 123
 
-# ParseXML | functie | camelCase
+# parseXML | functie | camelCase
+def parseXML(xml):
+    return xml
 
 # isValidPassword | functie | camelCase
+def isValidPassword(password):
+    return True
 
-# sendHTTPRequest | functie | snake_case
+# send_HTTP_request | functie | snake_case
+def send_HTTP_request(url):
+    return url
 
 # ConvertToCsv | functie | camelCase
+def ConvertToCsv(data):
+    return data
 
-# usermanager | class | PascalCase
+# UserManager | class | PascalCase
+class UserManager:
+    pass
 
-# XML_parser | class | PascalCase
+# XMLParser | class | PascalCase
+class XMLParser:
+    pass
 
-# Student_grade | class | PascalCase
+# StudentGrade | class | PascalCase
+class StudentGrade:
+    pass
 
-# math-utils | class | PascalCase
+# MathUtils | class | PascalCase
+class MathUtils:
+    pass
 
-# gameEngine | class | PascalCase
+# GameEngine | class | PascalCase
+class GameEngine:
+    pass
 
-# apiClient | class | PascalCase
+# ApiClient | class | PascalCase
+class ApiClient:
+    pass
+
+
