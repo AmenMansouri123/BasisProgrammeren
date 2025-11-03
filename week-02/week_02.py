@@ -11,7 +11,7 @@ if getal > 0:
     print("Het getal is positief.")
 elif getal < 0:
     print("Het getal is negatief.")
-else:
+else:git status 
     print("Het getal is nul.")
 
 # Extra oefening: toon of het even of oneven is (alleen als het een geheel getal is)
